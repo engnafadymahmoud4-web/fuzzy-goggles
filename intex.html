@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090909">
+<meta name="description" content="NAFADI TECH — تطوير مواقع الويب، البرمجة، حلول Back-End والأمن السيبراني.">
+<title>Eng. Nafady Mahmoud| نُحوّل أفكارك إلى قوة رقمية</title>
+<style>
+:root{--bg:#090909;--panel:#121212;--panel2:#181612;--gold:#d8ad52;--gold2:#f5d88b;--white:#f6f3ec;--muted:#aaa49a;--line:rgba(216,173,82,.2);--shadow:0 22px 70px #0009}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Tahoma,Arial,sans-serif;background:var(--bg);color:var(--white);line-height:1.85;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+.container{width:min(1160px,92%);margin:auto}
+.gold{color:var(--gold2)}
+header{position:sticky;top:0;z-index:50;background:#090909eF;backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.logo{font-size:23px;font-weight:900;letter-spacing:1.3px;direction:ltr;white-space:nowrap}
+.logo b{color:var(--gold)}
+.navlinks{display:flex;gap:23px;color:#c7c0b3;font-size:13px}
+.navlinks a{transition:.2s}.navlinks a:hover{color:var(--gold2)}
+.nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:11px 19px;border-radius:5px;font-weight:bold;font-size:13px;transition:.25s;cursor:pointer}
+.nav-cta,.btn-gold{background:linear-gradient(120deg,#a87827,#f0d17b,#b78735);color:#17120a;border:1px solid #f1d68d;box-shadow:0 8px 25px #c99a3c24}
+.btn-outline{border:1px solid var(--line);color:var(--gold2);background:#ffffff05}
+.btn:hover,.nav-cta:hover{transform:translateY(-3px);filter:brightness(1.1)}
+.menu{display:none;background:none;color:var(--gold2);border:1px solid var(--line);border-radius:5px;padding:7px 12px;font-size:21px}
+.hero{min-height:660px;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:50px;padding:75px 0 85px;position:relative}
+.hero:before{content:"";position:absolute;width:500px;height:500px;border-radius:50%;background:#b88b3220;filter:blur(110px);left:-170px;top:40px;pointer-events:none}
+.kicker{color:var(--gold2);font-size:12px;letter-spacing:2.2px;font-weight:bold;display:flex;align-items:center;gap:10px}
+.kicker:before{content:"";width:30px;height:1px;background:var(--gold)}
+h1{font-size:clamp(39px,5.8vw,70px);line-height:1.25;margin:19px 0}
+h1 span{background:linear-gradient(110deg,#a8792a,#f8df9b,#c19340);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero-copy{font-size:16px;color:var(--muted);max-width:570px}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.trustline{display:flex;gap:20px;flex-wrap:wrap;margin-top:32px;color:#b9b2a5;font-size:12px}
+.trustline span:before{content:"✦";color:var(--gold);margin-left:7px}
+.hero-visual{position:relative}
+.hero-visual img{width:100%;height:440px;object-fit:cover;object-position:top center;border-radius:8px;border:1px solid #d8ad5266;box-shadow:var(--shadow);filter:brightness(.92) contrast(1.04)}
+.hero-visual:after{content:"";position:absolute;inset:0;border-radius:8px;background:linear-gradient(0deg,#080808e6 0%,transparent 58%);pointer-events:none}
+.visual-label{position:absolute;z-index:2;bottom:24px;right:24px;left:24px}
+.visual-label small{color:var(--gold2);letter-spacing:2px}
+.visual-label h3{font-size:25px;margin-top:5px}
+.corner{position:absolute;z-index:3;top:-15px;left:-15px;width:95px;height:95px;border-top:2px solid var(--gold);border-left:2px solid var(--gold)}
+section{padding:82px 0}
+.section-head{text-align:center;max-width:690px;margin:0 auto 42px}
+.overline{color:var(--gold);font-size:11px;letter-spacing:2.5px;font-weight:bold}
+h2{font-size:clamp(29px,4vw,43px);line-height:1.35;margin:8px 0 10px}
+.section-head p{color:var(--muted);font-size:14px}
+.services{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.service{background:linear-gradient(145deg,#191713,#101010);border:1px solid var(--line);border-radius:7px;overflow:hidden;transition:.3s}
+.service:hover{transform:translateY(-6px);border-color:#d8ad5280;box-shadow:var(--shadow)}
+.service img{width:100%;height:185px;object-fit:cover;filter:brightness(.72) saturate(.75);transition:.4s}
+.service:hover img{filter:brightness(.9) saturate(.95);transform:scale(1.025)}
+.service-body{padding:22px}
+.service-icon{font-size:22px;color:var(--gold2)}
+.service h3{font-size:18px;margin:5px 0 7px}
+.service p{font-size:13px;color:var(--muted)}
+.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:15px}
+.tag{border:1px solid #d8ad5233;color:#d9c18d;padding:3px 9px;border-radius:3px;font-size:10px;direction:ltr}
+.band{background:linear-gradient(90deg,#17130c,#211a0e,#111);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:center}
+.split img{height:380px;width:100%;object-fit:cover;border:1px solid var(--line);border-radius:7px;filter:brightness(.75)}
+.split p{color:var(--muted);font-size:14px;margin:12px 0}
+.points{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:22px}
+.point{border-right:2px solid var(--gold);padding:8px 12px;background:#ffffff06}
+.point strong{display:block;font-size:13px}.point span{font-size:11px;color:var(--muted)}
+.security-note{margin-top:18px;border:1px solid #d8ad5240;background:#d8ad520a;padding:13px 15px;border-radius:5px;color:#c8bda8;font-size:12px}
+.stack{display:grid;grid-template-columns:repeat(4,1fr);gap:13px}
+.tech{padding:22px 15px;text-align:center;background:#111;border:1px solid var(--line);border-radius:6px}
+.tech strong{display:block;color:var(--gold2);font-size:16px;direction:ltr}
+.tech span{font-size:11px;color:var(--muted)}
+.projects{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.project{display:grid;grid-template-columns:155px 1fr;gap:18px;align-items:center;background:#121212;border:1px solid var(--line);padding:14px;border-radius:6px}
+.project img{height:125px;width:155px;object-fit:cover;filter:brightness(.75)}
+.project small{color:var(--gold);font-size:10px;letter-spacing:1px}
+.project h3{font-size:16px;margin:3px 0}.project p{font-size:12px;color:var(--muted)}
+.process{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.step{padding:22px;border-top:1px solid var(--gold);background:linear-gradient(#17140e,#101010)}
+.step b{font-size:25px;color:var(--gold);font-family:Georgia,serif}
+.step h3{font-size:15px;margin:5px 0}.step p{font-size:12px;color:var(--muted)}
+.contactbox{position:relative;text-align:center;padding:58px 25px;border:1px solid #d8ad5266;background:radial-gradient(ellipse at center,#30230d 0,#111 65%);border-radius:8px;overflow:hidden}
+.contactbox p{color:var(--muted);font-size:14px;max-width:600px;margin:10px auto 23px}
+.contactbox .btn{margin:4px}
+footer{border-top:1px solid var(--line);padding:24px 0;color:#8f887c;font-size:11px}
+.footer-inner{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+.reveal{opacity:0;transform:translateY(20px);transition:.7s}.reveal.show{opacity:1;transform:none}
+#top{position:fixed;bottom:20px;left:20px;z-index:30;background:#c99b43;color:#100d07;border:0;border-radius:50%;width:42px;height:42px;font-size:19px;display:none;cursor:pointer}
+@media(max-width:850px){.navlinks{display:none;position:absolute;top:76px;right:0;left:0;background:#101010;padding:18px 5%;flex-direction:column;border-bottom:1px solid var(--line)}.navlinks.open{display:flex}.menu{display:block}.nav-cta{display:none}.hero{grid-template-columns:1fr;padding-top:55px}.hero-visual{max-width:650px}.services{grid-template-columns:repeat(2,1fr)}.split{gap:25px}.process{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:580px){.hero{min-height:auto}.hero-visual img{height:320px}.services,.projects,.split{grid-template-columns:1fr}.stack{grid-template-columns:repeat(2,1fr)}.project{grid-template-columns:115px 1fr}.project img{width:115px;height:110px}.points{grid-template-columns:1fr 1fr}section{padding:60px 0}.process{gap:9px}.step{padding:15px}}
+</style>
+</head>
+<body>
+<header>
+<div class="container nav">
+  <a class="logo" href="#home">NAFADI <b>TECH</b></a>
+  <nav class="navlinks" id="navlinks">
+   <a href="#home">الرئيسية</a><a href="#services">خدماتنا</a><a href="#expertise">التخصصات</a><a href="#projects">أعمالنا</a><a href="#process">آلية العمل</a><a href="#contact">تواصل معنا</a>
+  </nav>
+  <a class="nav-cta" href="#contact">ابدأ مشروعك ↗</a>
+  <button class="menu" id="menu" aria-label="فتح القائمة">☰</button>
+</div>
+</header>
+<main>
+<section class="container hero" id="home">
+<div class="reveal">
+  <div class="kicker">ENG. NAFADY MAHMOUD · DIGITAL SOLUTIONS</div>
+  <h1>أفكارك تستحق<br><span>حضوراً رقمياً استثنائياً</span></h1>
+  <p class="hero-copy">نصمّم ونطوّر تجارب رقمية تجمع بين قوة البرمجة وأناقة التصميم. من واجهات الويب إلى الأنظمة الخلفية والأمن السيبراني — نبني حلولاً تساعد مشروعك على التقدّم بثقة.</p>
+  <div class="hero-actions"><a class="btn btn-gold" href="#contact">ناقش مشروعك معنا ↗</a><a class="btn btn-outline" href="#services">اكتشف خدماتنا</a></div>
+  <div class="trustline"><span>تصميم احترافي</span><span>تطوير متكامل</span><span>اهتمام بالأمان</span></div>
+</div>
+<div class="hero-visual reveal">
+  <i class="corner"></i>
+  <img src="nafady.jpg?v=2" alt="Eng. Nafady Mahmoud">
+
+  <div class="visual-label"><small>ENG. NAFADY MAHMOUD</small><h3>التقنية بفكر مختلف.</h3></div>
+</div>
+</section>
+
+<section id="services">
+<div class="container">
+  <div class="section-head reveal"><div class="overline">WHAT WE BUILD</div><h2>خدمات تصنع <span class="gold">فرقاً حقيقياً</span></h2><p>حلول تقنية مصممة حول احتياجاتك، مع وضوح في التنفيذ واهتمام بالتفاصيل.</p></div>
+  <div class="services">
+   <article class="service reveal"><img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=900&q=80" alt="مطور يعمل على واجهة موقع"><div class="service-body"><div class="service-icon">⌘</div><h3>Front-End Development</h3><p>بناء واجهات جذابة وسريعة ومتجاوبة تعمل بسلاسة على الهاتف والكمبيوتر.</p><div class="tags"><span class="tag">HTML5</span><span class="tag">CSS3</span><span class="tag">JavaScript</span><span class="tag">Responsive UI</span></div></div></article>
+   <article class="service reveal"><img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=900&q=80" alt="خوادم ومراكز بيانات"><div class="service-body"><div class="service-icon">⌘</div><h3>Back-End Development</h3><p>تطوير منطق الخادم، وإدارة المستخدمين والبيانات، وربط قواعد البيانات وواجهات API.</p><div class="tags"><span class="tag">Python</span><span class="tag">Flask</span><span class="tag">APIs</span><span class="tag">Databases</span></div></div></article>
+   <article class="service reveal"><img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=900&q=80" alt="مفهوم الأمن السيبراني"><div class="service-body"><div class="service-icon">◇</div><h3>Cybersecurity</h3><p>ممارسات حماية تساعد على تقليل المخاطر: مراجعة الإعدادات، حماية الجلسات، والتحقق من المدخلات.</p><div class="tags"><span class="tag">Secure Coding</span><span class="tag">OWASP</span><span class="tag">Security Review</span></div></div></article>
+   <article class="service reveal"><img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?auto=format&fit=crop&w=900&q=80" alt="شاشة تحتوي على شيفرة برمجية"><div class="service-body"><div class="service-icon">⌘</div><h3>Python & Automation</h3><p>برامج وأدوات مخصصة لأتمتة المهام وتنظيم البيانات وتسهيل العمليات اليومية.</p><div class="tags"><span class="tag">Python</span><span class="tag">Automation</span><span class="tag">Scripts</span></div></div></article>
+   <article class="service reveal"><img src="https://images.unsplash.com/photo-1558655146-9f40138edfeb?auto=format&fit=crop&w=900&q=80" alt="تصميم واجهات وتجربة مستخدم"><div class="service-body"><div class="service-icon">✧</div><h3>UI / UX Design</h3><p>تنظيم المحتوى ورسم تجربة واضحة تجعل الوصول للمعلومة والخدمة أسهل.</p><div class="tags"><span class="tag">User Experience</span><span class="tag">Interface Design</span></div></div></article>
+   <article class="service reveal"><img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=900&q=80" alt="تحليل أعمال ولوحة بيانات"><div class="service-body"><div class="service-icon">↗</div><h3>Digital Presence</h3><p>مواقع تعريفية وصفحات خدمات تساعد نشاطك على عرض قيمته وبناء ثقة العملاء.</p><div class="tags"><span class="tag">Business Websites</span><span class="tag">Landing Pages</span></div></div></article>
+  </div>
+</div>
+</section>
+
+<section class="band" id="expertise">
+<div class="container split">
+  <div class="reveal"><div class="overline">FULL-STACK MINDSET</div><h2>من أول سطر كود<br><span class="gold">إلى تجربة متكاملة</span></h2><p>الواجهة الأمامية هي ما يتفاعل معه الزائر، أما الواجهة الخلفية فتدير العمليات والبيانات خلف الكواليس. وعندما يعمل الاثنان معاً، تحصل على موقع متكامل قابل للتطوير.</p><div class="points"><div class="point"><strong>Front-End</strong><span>واجهة وتجربة المستخدم</span></div><div class="point"><strong>Back-End</strong><span>الخادم والمنطق والبيانات</span></div><div class="point"><strong>Integration</strong><span>ربط الواجهة بالخدمات</span></div><div class="point"><strong>Security</strong><span>تقليل المخاطر الأمنية</span></div></div></div>
+  <div class="reveal"><img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1100&q=85" alt="فريق تقني يعمل على مشروع رقمي"><div class="security-note">الأمان ليس إضافة شكلية: لا نضع كلمات مرور أو مفاتيح سرية داخل كود المتصفح. الحماية الفعلية تتطلب إعداداً آمناً للخادم وقواعد البيانات وتحديثات مستمرة.</div></div>
+</div>
+</section>
+
+<section>
+<div class="container">
+  <div class="section-head reveal"><div class="overline">OUR TOOLKIT</div><h2>تقنيات نعتمد عليها</h2><p>مجموعة أدوات لبناء مواقع وتطبيقات قابلة للصيانة والتطوير.</p></div>
+  <div class="stack reveal">
+   <div class="tech"><strong>HTML5</strong><span>هيكلة صفحات الويب</span></div><div class="tech"><strong>CSS3</strong><span>التصميم والتنسيق</span></div><div class="tech"><strong>JavaScript</strong><span>التفاعل والمنطق بالمتصفح</span></div><div class="tech"><strong>Python</strong><span>برمجة وتطوير الخادم</span></div><div class="tech"><strong>Flask</strong><span>تطبيقات الويب</span></div><div class="tech"><strong>REST API</strong><span>تبادل البيانات</span></div><div class="tech"><strong>SQL</strong><span>قواعد البيانات</span></div><div class="tech"><strong>Git / GitHub</strong><span>إدارة نسخ الكود</span></div>
+  </div>
+</div>
+</section>
+
+<section id="projects">
+<div class="container">
+  <div class="section-head reveal"><div class="overline">POSSIBILITIES</div><h2>ماذا يمكننا أن نبني؟</h2><p>أمثلة على أنواع المشاريع التي يمكن تطويرها وفق متطلباتك.</p></div>
+  <div class="projects">
+   <article class="project reveal"><img src="https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?auto=format&fit=crop&w=500&q=80" alt="موقع شركة"><div><small>01 / WEB</small><h3>موقع شركة احترافي</h3><p>عرض الخدمات والهوية ووسائل التواصل.</p></div></article>
+   <article class="project reveal"><img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=500&q=80" alt="لوحة تحكم بيانات"><div><small>02 / DASHBOARD</small><h3>لوحة تحكم ذكية</h3><p>عرض البيانات ومتابعة العمليات.</p></div></article>
+   <article class="project reveal"><img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=500&q=80" alt="تطبيق رقمي" onerror="this.style.display='none'"><div><small>03 / APPLICATION</small><h3>تطبيق أو أداة مخصصة</h3><p>حل رقمي مبني حول احتياج محدد.</p></div></article>
+   <article class="project reveal"><img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?auto=format&fit=crop&w=500&q=80" alt="شيفرة برمجية"><div><small>04 / AUTOMATION</small><h3>أتمتة بالبرمجة</h3><p>تقليل الأعمال المتكررة وتوفير الوقت.</p></div></article>
+  </div>
+</div>
+</section>
+
+<section class="band" id="process">
+<div class="container">
+  <div class="section-head reveal"><div class="overline">HOW WE WORK</div><h2>خطوات واضحة. <span class="gold">نتيجة مدروسة.</span></h2><p>نعمل معك خطوة بخطوة حتى تكون الصورة واضحة قبل بدء التنفيذ.</p></div>
+  <div class="process">
+   <div class="step reveal"><b>01</b><h3>فهم الفكرة</h3><p>نحدد الهدف والجمهور والوظائف المطلوبة.</p></div>
+   <div class="step reveal"><b>02</b><h3>التخطيط والتصميم</h3><p>نرتب الصفحات والتجربة والشكل البصري.</p></div>
+   <div class="step reveal"><b>03</b><h3>التطوير والاختبار</h3><p>نبني الحل ونختبر التوافق والوظائف والأمان.</p></div>
+   <div class="step reveal"><b>04</b><h3>التسليم والتحسين</h3><p>نراجع التفاصيل ونحدد خطوات التطوير التالية.</p></div>
+  </div>
+</div>
+</section>
+
+<section id="contact">
+<div class="container">
+  <div class="contactbox reveal"><div class="overline">YOUR NEXT MOVE</div><h2>خلّي فكرتك تبدأ النهارده.</h2><p>كل مشروع قوي يبدأ بمحادثة واضحة. ابعت تفاصيل فكرتك، وخلّينا نحدد معاً أنسب طريق لتنفيذها.</p><a class="btn btn-gold" href="https://wa.me/201008209378" target="_blank" rel="noopener">تواصل عبر واتساب ↗</a><a class="btn btn-outline" href="#services">استكشف الخدمات</a></div>
+</div>
+</section>
+</main>
+<footer><div class="container footer-inner"><span class="logo">NAFADI <b>TECH</b></span><span>© <span id="year"></span> NAFADI TECH. جميع الحقوق محفوظة.</span><span>Built with ambition. Designed for impact.</span></div></footer>
+<button id="top" aria-label="العودة للأعلى">↑</button>
+<script>
+const menu=document.getElementById('menu'),links=document.getElementById('navlinks');
+menu.addEventListener('click',()=>links.classList.toggle('open'));
+links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>links.classList.remove('open')));
+document.getElementById('year').textContent=new Date().getFullYear();
+const topBtn=document.getElementById('top');
+window.addEventListener('scroll',()=>{topBtn.style.display=window.scrollY>450?'block':'none'});
+topBtn.addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));
+const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('show');observer.unobserve(entry.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+</script>
+</body>
+</html>
